@@ -1,0 +1,6 @@
+{
+  "name": "Meridian HealthOps Analytics",
+  "description": "Executive hospital operations analytics dashboard with demand heatmaps, staff efficiency scoring, bottleneck forecasting, and a grounded AI operations analyst.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

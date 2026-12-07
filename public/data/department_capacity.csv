@@ -1,0 +1,11 @@
+Department,BedsAvailable,TargetDoctors,TargetNurses,TargetSupportStaff,TotalRosteredStaff
+Emergency,24,10,22,8,63
+Cardiology,18,7,16,5,44
+Orthopedics,16,6,14,5,39
+Pediatrics,20,8,18,6,49
+Oncology,14,6,15,5,41
+General Surgery,18,8,17,6,48
+Internal Medicine,22,9,20,7,57
+Maternity,20,7,19,6,50
+Neurology,12,5,11,4,31
+Nephrology,14,5,12,4,33

@@ -1,0 +1,456 @@
+StaffID,StaffName,Gender,Role,Department,EmploymentType,YearsExperience
+ST-1001,Dr. Chukwuemeka Olatunji,Male,Doctor,Emergency,Full-Time,18
+ST-1002,Dr. Chidinma Chukwu,Female,Doctor,Emergency,Locum,15
+ST-1003,Dr. Damilola Mohammed,Male,Doctor,Emergency,Full-Time,23
+ST-1004,Dr. Yetunde Bello,Female,Doctor,Emergency,Full-Time,21
+ST-1005,Dr. Zainab Danladi,Female,Doctor,Emergency,Full-Time,24
+ST-1006,Dr. Adebayo Fashola,Male,Doctor,Emergency,Full-Time,8
+ST-1007,Dr. Yetunde Okafor,Female,Doctor,Emergency,Full-Time,19
+ST-1008,Dr. Blessing Balogun,Female,Doctor,Emergency,Full-Time,23
+ST-1009,Dr. Yetunde Osei,Female,Doctor,Emergency,Locum,24
+ST-1010,Dr. David Garba,Male,Doctor,Emergency,Full-Time,23
+ST-1011,Dr. Kelechi Balogun,Male,Doctor,Emergency,Part-Time,14
+ST-1012,Dr. Adebayo Osei,Male,Doctor,Emergency,Locum,15
+ST-1013,Dr. Sadiya Fashola,Female,Doctor,Emergency,Locum,20
+ST-1014,Dr. Daniel Mohammed,Male,Doctor,Emergency,Full-Time,3
+ST-1015,Dr. Kemi Bello,Female,Doctor,Emergency,Full-Time,15
+ST-1016,Dr. David Eze,Male,Doctor,Emergency,Full-Time,24
+ST-1017,Kemi Abubakar,Female,Nurse,Emergency,Full-Time,4
+ST-1018,Haruna Nwosu,Male,Nurse,Emergency,Full-Time,9
+ST-1019,Fatima Lawal,Female,Nurse,Emergency,Part-Time,8
+ST-1020,Sadiya Chukwu,Female,Nurse,Emergency,Locum,5
+ST-1021,Oluwaseun Abubakar,Male,Nurse,Emergency,Full-Time,10
+ST-1022,Oluwaseun Chukwu,Male,Nurse,Emergency,Full-Time,16
+ST-1023,Segun Balogun,Male,Nurse,Emergency,Part-Time,17
+ST-1024,Ifunanya Ibe,Female,Nurse,Emergency,Full-Time,12
+ST-1025,Adaeze Mohammed,Female,Nurse,Emergency,Full-Time,4
+ST-1026,Ifunanya Balogun,Female,Nurse,Emergency,Locum,7
+ST-1027,Kemi Osei,Female,Nurse,Emergency,Part-Time,13
+ST-1028,Sadiya Eze,Female,Nurse,Emergency,Full-Time,2
+ST-1029,Esther Adebisi,Female,Nurse,Emergency,Full-Time,20
+ST-1030,Chidinma Fashola,Female,Nurse,Emergency,Full-Time,13
+ST-1031,Usman Osei,Male,Nurse,Emergency,Full-Time,10
+ST-1032,Ngozi Danladi,Female,Nurse,Emergency,Full-Time,14
+ST-1033,Adaeze Suleiman,Female,Nurse,Emergency,Part-Time,5
+ST-1034,Damilola Abubakar,Male,Nurse,Emergency,Part-Time,18
+ST-1035,Obinna Balogun,Male,Nurse,Emergency,Full-Time,7
+ST-1036,Damilola Suleiman,Male,Nurse,Emergency,Full-Time,11
+ST-1037,Folake Garba,Female,Nurse,Emergency,Full-Time,8
+ST-1038,Ngozi Akinola,Female,Nurse,Emergency,Full-Time,9
+ST-1039,Sadiya Adeyemi,Female,Nurse,Emergency,Full-Time,10
+ST-1040,Chukwuemeka Fashola,Male,Nurse,Emergency,Locum,18
+ST-1041,Sadiya Danladi,Female,Nurse,Emergency,Part-Time,15
+ST-1042,Chioma Lawal,Female,Nurse,Emergency,Part-Time,1
+ST-1043,Daniel Onyeka,Male,Nurse,Emergency,Full-Time,4
+ST-1044,Adaeze Suleiman,Female,Nurse,Emergency,Full-Time,12
+ST-1045,Usman Adeyemi,Male,Nurse,Emergency,Full-Time,12
+ST-1046,Maryam Osei,Female,Nurse,Emergency,Full-Time,18
+ST-1047,Haruna Okonkwo,Male,Nurse,Emergency,Full-Time,13
+ST-1048,Grace Abubakar,Female,Nurse,Emergency,Full-Time,8
+ST-1049,Chukwuemeka Okafor,Male,Nurse,Emergency,Locum,15
+ST-1050,Amina Mohammed,Female,Nurse,Emergency,Part-Time,4
+ST-1051,Ngozi Umeh,Female,Nurse,Emergency,Full-Time,5
+ST-1052,Ibrahim Akinola,Male,Support Staff,Emergency,Full-Time,5
+ST-1053,Hauwa Akinola,Female,Support Staff,Emergency,Full-Time,4
+ST-1054,Damilola Balogun,Male,Support Staff,Emergency,Full-Time,4
+ST-1055,Femi Okonkwo,Male,Support Staff,Emergency,Full-Time,5
+ST-1056,Ibrahim Okafor,Male,Support Staff,Emergency,Full-Time,1
+ST-1057,Daniel Adebisi,Male,Support Staff,Emergency,Part-Time,6
+ST-1058,Adaeze Danladi,Female,Support Staff,Emergency,Full-Time,1
+ST-1059,Obinna Lawal,Male,Support Staff,Emergency,Part-Time,6
+ST-1060,Ngozi Balogun,Female,Support Staff,Emergency,Full-Time,10
+ST-1061,Babatunde Danladi,Male,Support Staff,Emergency,Full-Time,3
+ST-1062,Funke Ibe,Female,Support Staff,Emergency,Locum,4
+ST-1063,Yusuf Umeh,Male,Support Staff,Emergency,Locum,4
+ST-1064,Dr. Adaeze Adebisi,Female,Doctor,Cardiology,Full-Time,22
+ST-1065,Dr. Hauwa Adebisi,Female,Doctor,Cardiology,Full-Time,24
+ST-1066,Dr. Maryam Eze,Female,Doctor,Cardiology,Full-Time,3
+ST-1067,Dr. Maryam Garba,Female,Doctor,Cardiology,Full-Time,10
+ST-1068,Dr. Sani Suleiman,Male,Doctor,Cardiology,Locum,23
+ST-1069,Dr. Fatima Nwosu,Female,Doctor,Cardiology,Full-Time,21
+ST-1070,Dr. Zainab Olatunji,Female,Doctor,Cardiology,Full-Time,8
+ST-1071,Dr. Blessing Fashola,Female,Doctor,Cardiology,Part-Time,13
+ST-1072,Dr. Segun Danladi,Male,Doctor,Cardiology,Part-Time,18
+ST-1073,Dr. Victor Lawal,Male,Doctor,Cardiology,Full-Time,6
+ST-1074,Dr. Tolu Suleiman,Female,Doctor,Cardiology,Part-Time,16
+ST-1075,Obinna Adeyemi,Male,Nurse,Cardiology,Part-Time,5
+ST-1076,Yetunde Okafor,Female,Nurse,Cardiology,Full-Time,5
+ST-1077,Tunde Lawal,Male,Nurse,Cardiology,Full-Time,15
+ST-1078,Sani Akinola,Male,Nurse,Cardiology,Full-Time,12
+ST-1079,Oluwaseun Umeh,Male,Nurse,Cardiology,Full-Time,1
+ST-1080,Obinna Abubakar,Male,Nurse,Cardiology,Part-Time,16
+ST-1081,Segun Osei,Male,Nurse,Cardiology,Full-Time,19
+ST-1082,Halima Ibe,Female,Nurse,Cardiology,Full-Time,1
+ST-1083,Folake Nwosu,Female,Nurse,Cardiology,Full-Time,18
+ST-1084,Zainab Olatunji,Female,Nurse,Cardiology,Full-Time,17
+ST-1085,Segun Eze,Male,Nurse,Cardiology,Full-Time,10
+ST-1086,Samuel Eze,Male,Nurse,Cardiology,Part-Time,5
+ST-1087,Zainab Danladi,Female,Nurse,Cardiology,Full-Time,2
+ST-1088,Chidinma Okonkwo,Female,Nurse,Cardiology,Full-Time,15
+ST-1089,Grace Fashola,Female,Nurse,Cardiology,Full-Time,18
+ST-1090,Daniel Eze,Male,Nurse,Cardiology,Full-Time,13
+ST-1091,Yusuf Balogun,Male,Nurse,Cardiology,Full-Time,19
+ST-1092,Maryam Onyeka,Female,Nurse,Cardiology,Locum,6
+ST-1093,Babatunde Balogun,Male,Nurse,Cardiology,Full-Time,18
+ST-1094,Babatunde Adeyemi,Male,Nurse,Cardiology,Full-Time,4
+ST-1095,Fatima Lawal,Female,Nurse,Cardiology,Part-Time,16
+ST-1096,Folake Balogun,Female,Nurse,Cardiology,Full-Time,2
+ST-1097,Segun Nwosu,Male,Nurse,Cardiology,Part-Time,5
+ST-1098,Zainab Mohammed,Female,Nurse,Cardiology,Full-Time,13
+ST-1099,Fatima Bello,Female,Nurse,Cardiology,Full-Time,6
+ST-1100,Haruna Osei,Male,Support Staff,Cardiology,Full-Time,14
+ST-1101,Amina Umeh,Female,Support Staff,Cardiology,Part-Time,13
+ST-1102,Bisi Balogun,Female,Support Staff,Cardiology,Full-Time,2
+ST-1103,Segun Akinola,Male,Support Staff,Cardiology,Full-Time,1
+ST-1104,David Bello,Male,Support Staff,Cardiology,Part-Time,3
+ST-1105,Ifunanya Lawal,Female,Support Staff,Cardiology,Full-Time,11
+ST-1106,Victor Chukwu,Male,Support Staff,Cardiology,Full-Time,10
+ST-1107,Haruna Lawal,Male,Support Staff,Cardiology,Full-Time,14
+ST-1108,Dr. Funke Adebisi,Female,Doctor,Orthopedics,Full-Time,24
+ST-1109,Dr. Blessing Umeh,Female,Doctor,Orthopedics,Full-Time,10
+ST-1110,Dr. Daniel Lawal,Male,Doctor,Orthopedics,Full-Time,24
+ST-1111,Dr. Esther Onyeka,Female,Doctor,Orthopedics,Full-Time,12
+ST-1112,Dr. Sadiya Adebisi,Female,Doctor,Orthopedics,Full-Time,13
+ST-1113,Dr. Esther Fashola,Female,Doctor,Orthopedics,Full-Time,19
+ST-1114,Dr. Kemi Lawal,Female,Doctor,Orthopedics,Full-Time,23
+ST-1115,Dr. Oluwaseun Ibe,Male,Doctor,Orthopedics,Full-Time,15
+ST-1116,Dr. Femi Ibe,Male,Doctor,Orthopedics,Full-Time,10
+ST-1117,Victor Balogun,Male,Nurse,Orthopedics,Locum,11
+ST-1118,Hauwa Ibe,Female,Nurse,Orthopedics,Full-Time,5
+ST-1119,Ngozi Olatunji,Female,Nurse,Orthopedics,Full-Time,4
+ST-1120,Fatima Olatunji,Female,Nurse,Orthopedics,Part-Time,15
+ST-1121,Uche Chukwu,Female,Nurse,Orthopedics,Full-Time,3
+ST-1122,Zainab Adebisi,Female,Nurse,Orthopedics,Part-Time,16
+ST-1123,Yusuf Bello,Male,Nurse,Orthopedics,Full-Time,8
+ST-1124,David Abubakar,Male,Nurse,Orthopedics,Full-Time,10
+ST-1125,Bisi Okafor,Female,Nurse,Orthopedics,Part-Time,8
+ST-1126,Segun Fashola,Male,Nurse,Orthopedics,Full-Time,15
+ST-1127,Sani Ibe,Male,Nurse,Orthopedics,Locum,12
+ST-1128,Funke Umeh,Female,Nurse,Orthopedics,Full-Time,14
+ST-1129,Chioma Lawal,Female,Nurse,Orthopedics,Full-Time,10
+ST-1130,David Fashola,Male,Nurse,Orthopedics,Part-Time,11
+ST-1131,David Umeh,Male,Nurse,Orthopedics,Locum,7
+ST-1132,Obinna Bello,Male,Nurse,Orthopedics,Part-Time,14
+ST-1133,Halima Bello,Female,Nurse,Orthopedics,Full-Time,20
+ST-1134,Maryam Balogun,Female,Nurse,Orthopedics,Full-Time,4
+ST-1135,Folake Danladi,Female,Nurse,Orthopedics,Full-Time,6
+ST-1136,Femi Adeyemi,Male,Nurse,Orthopedics,Full-Time,15
+ST-1137,Fatima Okafor,Female,Nurse,Orthopedics,Part-Time,3
+ST-1138,Chukwuemeka Balogun,Male,Nurse,Orthopedics,Full-Time,14
+ST-1139,Oluwaseun Abubakar,Male,Support Staff,Orthopedics,Full-Time,6
+ST-1140,Grace Nwosu,Female,Support Staff,Orthopedics,Full-Time,2
+ST-1141,Tunde Onyeka,Male,Support Staff,Orthopedics,Full-Time,11
+ST-1142,Daniel Suleiman,Male,Support Staff,Orthopedics,Part-Time,13
+ST-1143,Amina Akinola,Female,Support Staff,Orthopedics,Full-Time,11
+ST-1144,Yusuf Abubakar,Male,Support Staff,Orthopedics,Full-Time,12
+ST-1145,Kemi Okonkwo,Female,Support Staff,Orthopedics,Full-Time,6
+ST-1146,Hauwa Garba,Female,Support Staff,Orthopedics,Full-Time,2
+ST-1147,Dr. Kemi Balogun,Female,Doctor,Pediatrics,Full-Time,19
+ST-1148,Dr. Victor Onyeka,Male,Doctor,Pediatrics,Full-Time,17
+ST-1149,Dr. Sadiya Olatunji,Female,Doctor,Pediatrics,Full-Time,14
+ST-1150,Dr. Uche Okonkwo,Female,Doctor,Pediatrics,Full-Time,22
+ST-1151,Dr. Tolu Abubakar,Female,Doctor,Pediatrics,Full-Time,19
+ST-1152,Dr. Chukwuemeka Abubakar,Male,Doctor,Pediatrics,Locum,3
+ST-1153,Dr. Esther Okafor,Female,Doctor,Pediatrics,Full-Time,6
+ST-1154,Dr. Ngozi Adebisi,Female,Doctor,Pediatrics,Full-Time,3
+ST-1155,Dr. Daniel Mohammed,Male,Doctor,Pediatrics,Full-Time,7
+ST-1156,Dr. Yusuf Akinola,Male,Doctor,Pediatrics,Full-Time,4
+ST-1157,Dr. Yusuf Abubakar,Male,Doctor,Pediatrics,Full-Time,16
+ST-1158,Dr. Ngozi Danladi,Female,Doctor,Pediatrics,Part-Time,15
+ST-1159,Fatima Balogun,Female,Nurse,Pediatrics,Full-Time,9
+ST-1160,Kemi Olatunji,Female,Nurse,Pediatrics,Full-Time,6
+ST-1161,Chioma Suleiman,Female,Nurse,Pediatrics,Full-Time,12
+ST-1162,Chidinma Fashola,Female,Nurse,Pediatrics,Full-Time,18
+ST-1163,Emeka Osei,Male,Nurse,Pediatrics,Part-Time,6
+ST-1164,Amina Okafor,Female,Nurse,Pediatrics,Full-Time,15
+ST-1165,Adaeze Okonkwo,Female,Nurse,Pediatrics,Full-Time,5
+ST-1166,Grace Adebisi,Female,Nurse,Pediatrics,Full-Time,14
+ST-1167,Segun Akinola,Male,Nurse,Pediatrics,Full-Time,5
+ST-1168,Blessing Ibe,Female,Nurse,Pediatrics,Full-Time,18
+ST-1169,Folake Eze,Female,Nurse,Pediatrics,Full-Time,7
+ST-1170,Esther Adebisi,Female,Nurse,Pediatrics,Full-Time,8
+ST-1171,Funke Adeyemi,Female,Nurse,Pediatrics,Full-Time,16
+ST-1172,Ibrahim Abubakar,Male,Nurse,Pediatrics,Part-Time,8
+ST-1173,Hauwa Eze,Female,Nurse,Pediatrics,Part-Time,15
+ST-1174,Damilola Lawal,Male,Nurse,Pediatrics,Locum,19
+ST-1175,Fatima Nwosu,Female,Nurse,Pediatrics,Full-Time,4
+ST-1176,Samuel Nwosu,Male,Nurse,Pediatrics,Full-Time,17
+ST-1177,Chioma Suleiman,Female,Nurse,Pediatrics,Full-Time,17
+ST-1178,Emeka Eze,Male,Nurse,Pediatrics,Full-Time,1
+ST-1179,Adaeze Onyeka,Female,Nurse,Pediatrics,Full-Time,10
+ST-1180,Oluwaseun Nwosu,Male,Nurse,Pediatrics,Full-Time,10
+ST-1181,Usman Mohammed,Male,Nurse,Pediatrics,Full-Time,17
+ST-1182,Kelechi Adebisi,Male,Nurse,Pediatrics,Full-Time,4
+ST-1183,Samuel Akinola,Male,Nurse,Pediatrics,Full-Time,15
+ST-1184,Funke Okafor,Female,Nurse,Pediatrics,Full-Time,14
+ST-1185,Amina Garba,Female,Nurse,Pediatrics,Full-Time,15
+ST-1186,Esther Okafor,Female,Nurse,Pediatrics,Part-Time,6
+ST-1187,Folake Akinola,Female,Support Staff,Pediatrics,Full-Time,15
+ST-1188,Yusuf Osei,Male,Support Staff,Pediatrics,Full-Time,5
+ST-1189,Kelechi Adeyemi,Male,Support Staff,Pediatrics,Full-Time,2
+ST-1190,Ifunanya Lawal,Female,Support Staff,Pediatrics,Part-Time,13
+ST-1191,Ngozi Chukwu,Female,Support Staff,Pediatrics,Full-Time,13
+ST-1192,Yusuf Fashola,Male,Support Staff,Pediatrics,Full-Time,10
+ST-1193,Zainab Chukwu,Female,Support Staff,Pediatrics,Part-Time,6
+ST-1194,Chidinma Suleiman,Female,Support Staff,Pediatrics,Full-Time,3
+ST-1195,Funke Ibe,Female,Support Staff,Pediatrics,Full-Time,1
+ST-1196,Dr. Usman Olatunji,Male,Doctor,Oncology,Full-Time,6
+ST-1197,Dr. Segun Okonkwo,Male,Doctor,Oncology,Full-Time,7
+ST-1198,Dr. Maryam Okafor,Female,Doctor,Oncology,Full-Time,19
+ST-1199,Dr. Chinedu Mohammed,Male,Doctor,Oncology,Full-Time,21
+ST-1200,Dr. Sadiya Adebisi,Female,Doctor,Oncology,Full-Time,9
+ST-1201,Dr. Victor Danladi,Male,Doctor,Oncology,Full-Time,22
+ST-1202,Dr. Nnamdi Balogun,Male,Doctor,Oncology,Full-Time,16
+ST-1203,Dr. Kemi Lawal,Female,Doctor,Oncology,Part-Time,15
+ST-1204,Dr. Sani Onyeka,Male,Doctor,Oncology,Full-Time,14
+ST-1205,Ifunanya Suleiman,Female,Nurse,Oncology,Locum,5
+ST-1206,Nnamdi Okonkwo,Male,Nurse,Oncology,Full-Time,11
+ST-1207,David Umeh,Male,Nurse,Oncology,Locum,18
+ST-1208,Blessing Okonkwo,Female,Nurse,Oncology,Full-Time,17
+ST-1209,Hauwa Adebisi,Female,Nurse,Oncology,Full-Time,12
+ST-1210,Amina Olatunji,Female,Nurse,Oncology,Full-Time,10
+ST-1211,Femi Osei,Male,Nurse,Oncology,Locum,10
+ST-1212,Uche Ibe,Female,Nurse,Oncology,Full-Time,15
+ST-1213,Yusuf Bello,Male,Nurse,Oncology,Full-Time,4
+ST-1214,Funke Fashola,Female,Nurse,Oncology,Full-Time,20
+ST-1215,Chioma Okonkwo,Female,Nurse,Oncology,Part-Time,3
+ST-1216,Blessing Onyeka,Female,Nurse,Oncology,Part-Time,1
+ST-1217,Babatunde Onyeka,Male,Nurse,Oncology,Full-Time,12
+ST-1218,Ifunanya Olatunji,Female,Nurse,Oncology,Part-Time,13
+ST-1219,Sadiya Okonkwo,Female,Nurse,Oncology,Full-Time,12
+ST-1220,Segun Akinola,Male,Nurse,Oncology,Full-Time,14
+ST-1221,Hauwa Suleiman,Female,Nurse,Oncology,Full-Time,3
+ST-1222,Babatunde Adebisi,Male,Nurse,Oncology,Full-Time,19
+ST-1223,Nnamdi Umeh,Male,Nurse,Oncology,Part-Time,15
+ST-1224,Chukwuemeka Olatunji,Male,Nurse,Oncology,Full-Time,1
+ST-1225,Emeka Lawal,Male,Nurse,Oncology,Full-Time,20
+ST-1226,Hauwa Chukwu,Female,Nurse,Oncology,Full-Time,10
+ST-1227,Amina Garba,Female,Nurse,Oncology,Full-Time,19
+ST-1228,Babatunde Bello,Male,Nurse,Oncology,Full-Time,12
+ST-1229,Blessing Akinola,Female,Support Staff,Oncology,Full-Time,15
+ST-1230,Yusuf Okonkwo,Male,Support Staff,Oncology,Full-Time,5
+ST-1231,David Bello,Male,Support Staff,Oncology,Full-Time,4
+ST-1232,Babatunde Nwosu,Male,Support Staff,Oncology,Part-Time,13
+ST-1233,Usman Danladi,Male,Support Staff,Oncology,Locum,15
+ST-1234,Kelechi Adeyemi,Male,Support Staff,Oncology,Full-Time,15
+ST-1235,Sadiya Olatunji,Female,Support Staff,Oncology,Full-Time,11
+ST-1236,Damilola Onyeka,Male,Support Staff,Oncology,Part-Time,2
+ST-1237,Dr. Victor Fashola,Male,Doctor,General Surgery,Full-Time,10
+ST-1238,Dr. Nnamdi Adeyemi,Male,Doctor,General Surgery,Full-Time,13
+ST-1239,Dr. Adebayo Abubakar,Male,Doctor,General Surgery,Part-Time,16
+ST-1240,Dr. Haruna Okonkwo,Male,Doctor,General Surgery,Locum,15
+ST-1241,Dr. Maryam Osei,Female,Doctor,General Surgery,Full-Time,21
+ST-1242,Dr. Ifunanya Abubakar,Female,Doctor,General Surgery,Locum,4
+ST-1243,Dr. Amina Akinola,Female,Doctor,General Surgery,Full-Time,5
+ST-1244,Dr. Obinna Akinola,Male,Doctor,General Surgery,Full-Time,6
+ST-1245,Dr. Amina Balogun,Female,Doctor,General Surgery,Full-Time,11
+ST-1246,Dr. David Eze,Male,Doctor,General Surgery,Full-Time,23
+ST-1247,Dr. Victor Chukwu,Male,Doctor,General Surgery,Full-Time,18
+ST-1248,Dr. Yetunde Olatunji,Female,Doctor,General Surgery,Locum,17
+ST-1249,Ifunanya Fashola,Female,Nurse,General Surgery,Full-Time,3
+ST-1250,Haruna Olatunji,Male,Nurse,General Surgery,Full-Time,7
+ST-1251,Chinedu Fashola,Male,Nurse,General Surgery,Locum,13
+ST-1252,Adebayo Danladi,Male,Nurse,General Surgery,Full-Time,7
+ST-1253,Adebayo Mohammed,Male,Nurse,General Surgery,Full-Time,13
+ST-1254,Sadiya Olatunji,Female,Nurse,General Surgery,Part-Time,4
+ST-1255,Obinna Eze,Male,Nurse,General Surgery,Full-Time,4
+ST-1256,Emeka Lawal,Male,Nurse,General Surgery,Full-Time,19
+ST-1257,Ifunanya Okafor,Female,Nurse,General Surgery,Part-Time,20
+ST-1258,Yetunde Okonkwo,Female,Nurse,General Surgery,Full-Time,12
+ST-1259,Kemi Akinola,Female,Nurse,General Surgery,Full-Time,1
+ST-1260,Folake Ibe,Female,Nurse,General Surgery,Full-Time,17
+ST-1261,Chinedu Adebisi,Male,Nurse,General Surgery,Part-Time,2
+ST-1262,Bisi Olatunji,Female,Nurse,General Surgery,Part-Time,8
+ST-1263,Hauwa Okonkwo,Female,Nurse,General Surgery,Full-Time,4
+ST-1264,Ibrahim Okonkwo,Male,Nurse,General Surgery,Full-Time,6
+ST-1265,Amina Eze,Female,Nurse,General Surgery,Full-Time,1
+ST-1266,Fatima Lawal,Female,Nurse,General Surgery,Full-Time,7
+ST-1267,Ifunanya Lawal,Female,Nurse,General Surgery,Full-Time,3
+ST-1268,Amina Adeyemi,Female,Nurse,General Surgery,Full-Time,10
+ST-1269,Zainab Lawal,Female,Nurse,General Surgery,Full-Time,14
+ST-1270,Femi Danladi,Male,Nurse,General Surgery,Full-Time,15
+ST-1271,Usman Osei,Male,Nurse,General Surgery,Part-Time,12
+ST-1272,Obinna Okonkwo,Male,Nurse,General Surgery,Full-Time,17
+ST-1273,Kelechi Akinola,Male,Nurse,General Surgery,Full-Time,17
+ST-1274,Nnamdi Fashola,Male,Nurse,General Surgery,Full-Time,15
+ST-1275,Damilola Chukwu,Male,Support Staff,General Surgery,Part-Time,5
+ST-1276,Samuel Chukwu,Male,Support Staff,General Surgery,Full-Time,1
+ST-1277,Chidinma Eze,Female,Support Staff,General Surgery,Full-Time,3
+ST-1278,Babatunde Ibe,Male,Support Staff,General Surgery,Full-Time,8
+ST-1279,Daniel Okafor,Male,Support Staff,General Surgery,Full-Time,4
+ST-1280,Sadiya Garba,Female,Support Staff,General Surgery,Full-Time,7
+ST-1281,Esther Bello,Female,Support Staff,General Surgery,Full-Time,1
+ST-1282,Amina Abubakar,Female,Support Staff,General Surgery,Full-Time,3
+ST-1283,Sani Akinola,Male,Support Staff,General Surgery,Full-Time,5
+ST-1284,Folake Fashola,Female,Support Staff,General Surgery,Full-Time,1
+ST-1285,Dr. Ifunanya Adebisi,Female,Doctor,Internal Medicine,Locum,18
+ST-1286,Dr. Yetunde Garba,Female,Doctor,Internal Medicine,Full-Time,19
+ST-1287,Dr. Nnamdi Onyeka,Male,Doctor,Internal Medicine,Part-Time,12
+ST-1288,Dr. Esther Lawal,Female,Doctor,Internal Medicine,Full-Time,9
+ST-1289,Dr. Bisi Adebisi,Female,Doctor,Internal Medicine,Full-Time,6
+ST-1290,Dr. Emeka Osei,Male,Doctor,Internal Medicine,Part-Time,7
+ST-1291,Dr. Victor Abubakar,Male,Doctor,Internal Medicine,Full-Time,21
+ST-1292,Dr. Babatunde Okonkwo,Male,Doctor,Internal Medicine,Full-Time,13
+ST-1293,Dr. Fatima Fashola,Female,Doctor,Internal Medicine,Full-Time,16
+ST-1294,Dr. David Fashola,Male,Doctor,Internal Medicine,Full-Time,12
+ST-1295,Dr. Bisi Lawal,Female,Doctor,Internal Medicine,Part-Time,6
+ST-1296,Dr. Victor Balogun,Male,Doctor,Internal Medicine,Full-Time,6
+ST-1297,Dr. Uche Lawal,Female,Doctor,Internal Medicine,Full-Time,7
+ST-1298,Dr. Adaeze Balogun,Female,Doctor,Internal Medicine,Full-Time,21
+ST-1299,Ibrahim Okonkwo,Male,Nurse,Internal Medicine,Full-Time,4
+ST-1300,Emeka Danladi,Male,Nurse,Internal Medicine,Part-Time,19
+ST-1301,Esther Mohammed,Female,Nurse,Internal Medicine,Locum,11
+ST-1302,Sani Chukwu,Male,Nurse,Internal Medicine,Full-Time,13
+ST-1303,Kelechi Onyeka,Male,Nurse,Internal Medicine,Locum,2
+ST-1304,Hauwa Mohammed,Female,Nurse,Internal Medicine,Full-Time,20
+ST-1305,Femi Garba,Male,Nurse,Internal Medicine,Full-Time,17
+ST-1306,Blessing Eze,Female,Nurse,Internal Medicine,Full-Time,2
+ST-1307,David Adebisi,Male,Nurse,Internal Medicine,Full-Time,7
+ST-1308,Ifunanya Chukwu,Female,Nurse,Internal Medicine,Full-Time,6
+ST-1309,Hauwa Bello,Female,Nurse,Internal Medicine,Full-Time,7
+ST-1310,Nnamdi Umeh,Male,Nurse,Internal Medicine,Full-Time,18
+ST-1311,Funke Danladi,Female,Nurse,Internal Medicine,Full-Time,12
+ST-1312,Bisi Lawal,Female,Nurse,Internal Medicine,Locum,3
+ST-1313,Chukwuemeka Mohammed,Male,Nurse,Internal Medicine,Full-Time,18
+ST-1314,Zainab Mohammed,Female,Nurse,Internal Medicine,Full-Time,17
+ST-1315,Daniel Fashola,Male,Nurse,Internal Medicine,Full-Time,11
+ST-1316,Victor Bello,Male,Nurse,Internal Medicine,Full-Time,3
+ST-1317,Usman Okafor,Male,Nurse,Internal Medicine,Full-Time,10
+ST-1318,Chioma Garba,Female,Nurse,Internal Medicine,Locum,14
+ST-1319,Adaeze Bello,Female,Nurse,Internal Medicine,Full-Time,17
+ST-1320,Adebayo Osei,Male,Nurse,Internal Medicine,Full-Time,3
+ST-1321,Fatima Bello,Female,Nurse,Internal Medicine,Part-Time,20
+ST-1322,Blessing Akinola,Female,Nurse,Internal Medicine,Full-Time,9
+ST-1323,Damilola Osei,Male,Nurse,Internal Medicine,Full-Time,16
+ST-1324,Victor Fashola,Male,Nurse,Internal Medicine,Full-Time,7
+ST-1325,Bisi Okafor,Female,Nurse,Internal Medicine,Full-Time,10
+ST-1326,Emeka Chukwu,Male,Nurse,Internal Medicine,Full-Time,7
+ST-1327,Esther Lawal,Female,Nurse,Internal Medicine,Full-Time,4
+ST-1328,Femi Balogun,Male,Nurse,Internal Medicine,Full-Time,3
+ST-1329,Chioma Fashola,Female,Nurse,Internal Medicine,Full-Time,12
+ST-1330,Haruna Abubakar,Male,Nurse,Internal Medicine,Full-Time,2
+ST-1331,Amina Adeyemi,Female,Support Staff,Internal Medicine,Locum,10
+ST-1332,Sadiya Garba,Female,Support Staff,Internal Medicine,Full-Time,10
+ST-1333,Kelechi Balogun,Male,Support Staff,Internal Medicine,Full-Time,8
+ST-1334,Chukwuemeka Osei,Male,Support Staff,Internal Medicine,Full-Time,12
+ST-1335,Samuel Garba,Male,Support Staff,Internal Medicine,Full-Time,11
+ST-1336,Oluwaseun Olatunji,Male,Support Staff,Internal Medicine,Full-Time,7
+ST-1337,Amina Lawal,Female,Support Staff,Internal Medicine,Full-Time,6
+ST-1338,Nnamdi Bello,Male,Support Staff,Internal Medicine,Full-Time,3
+ST-1339,Victor Abubakar,Male,Support Staff,Internal Medicine,Full-Time,15
+ST-1340,Chinedu Olatunji,Male,Support Staff,Internal Medicine,Full-Time,1
+ST-1341,Hauwa Ibe,Female,Support Staff,Internal Medicine,Part-Time,5
+ST-1342,Dr. Adebayo Onyeka,Male,Doctor,Maternity,Full-Time,23
+ST-1343,Dr. Amina Okafor,Female,Doctor,Maternity,Full-Time,8
+ST-1344,Dr. Zainab Mohammed,Female,Doctor,Maternity,Full-Time,19
+ST-1345,Dr. Zainab Ibe,Female,Doctor,Maternity,Full-Time,5
+ST-1346,Dr. Bisi Okafor,Female,Doctor,Maternity,Full-Time,5
+ST-1347,Dr. Funke Okafor,Female,Doctor,Maternity,Full-Time,17
+ST-1348,Dr. Emeka Garba,Male,Doctor,Maternity,Full-Time,19
+ST-1349,Dr. Amina Okafor,Female,Doctor,Maternity,Full-Time,15
+ST-1350,Dr. Adebayo Okafor,Male,Doctor,Maternity,Full-Time,15
+ST-1351,Dr. Chioma Onyeka,Female,Doctor,Maternity,Full-Time,8
+ST-1352,Dr. Chioma Okonkwo,Female,Doctor,Maternity,Full-Time,20
+ST-1353,Ibrahim Okafor,Male,Nurse,Maternity,Part-Time,19
+ST-1354,Adebayo Akinola,Male,Nurse,Maternity,Full-Time,6
+ST-1355,Ifunanya Okafor,Female,Nurse,Maternity,Full-Time,19
+ST-1356,Samuel Umeh,Male,Nurse,Maternity,Part-Time,6
+ST-1357,Obinna Akinola,Male,Nurse,Maternity,Full-Time,7
+ST-1358,Daniel Osei,Male,Nurse,Maternity,Full-Time,15
+ST-1359,Ibrahim Bello,Male,Nurse,Maternity,Full-Time,13
+ST-1360,Maryam Danladi,Female,Nurse,Maternity,Full-Time,12
+ST-1361,Adebayo Olatunji,Male,Nurse,Maternity,Full-Time,12
+ST-1362,Victor Chukwu,Male,Nurse,Maternity,Full-Time,19
+ST-1363,Hauwa Mohammed,Female,Nurse,Maternity,Full-Time,8
+ST-1364,Nnamdi Adeyemi,Male,Nurse,Maternity,Full-Time,12
+ST-1365,Chukwuemeka Suleiman,Male,Nurse,Maternity,Full-Time,5
+ST-1366,Chinedu Mohammed,Male,Nurse,Maternity,Full-Time,16
+ST-1367,Kemi Adeyemi,Female,Nurse,Maternity,Full-Time,9
+ST-1368,Samuel Onyeka,Male,Nurse,Maternity,Full-Time,4
+ST-1369,Emeka Akinola,Male,Nurse,Maternity,Full-Time,15
+ST-1370,Babatunde Adebisi,Male,Nurse,Maternity,Full-Time,7
+ST-1371,Hauwa Okafor,Female,Nurse,Maternity,Part-Time,5
+ST-1372,Obinna Suleiman,Male,Nurse,Maternity,Full-Time,15
+ST-1373,Daniel Chukwu,Male,Nurse,Maternity,Part-Time,14
+ST-1374,Grace Danladi,Female,Nurse,Maternity,Full-Time,6
+ST-1375,Tolu Eze,Female,Nurse,Maternity,Part-Time,10
+ST-1376,Obinna Mohammed,Male,Nurse,Maternity,Part-Time,15
+ST-1377,Chioma Suleiman,Female,Nurse,Maternity,Full-Time,10
+ST-1378,Yetunde Bello,Female,Nurse,Maternity,Locum,12
+ST-1379,Babatunde Chukwu,Male,Nurse,Maternity,Full-Time,2
+ST-1380,Kemi Okonkwo,Female,Nurse,Maternity,Full-Time,15
+ST-1381,Zainab Akinola,Female,Nurse,Maternity,Locum,5
+ST-1382,Nnamdi Lawal,Male,Nurse,Maternity,Locum,18
+ST-1383,Fatima Adeyemi,Female,Support Staff,Maternity,Full-Time,2
+ST-1384,Emeka Bello,Male,Support Staff,Maternity,Part-Time,13
+ST-1385,Maryam Mohammed,Female,Support Staff,Maternity,Full-Time,11
+ST-1386,Adaeze Nwosu,Female,Support Staff,Maternity,Part-Time,2
+ST-1387,Hauwa Balogun,Female,Support Staff,Maternity,Locum,9
+ST-1388,Fatima Osei,Female,Support Staff,Maternity,Part-Time,10
+ST-1389,Hauwa Ibe,Female,Support Staff,Maternity,Full-Time,10
+ST-1390,Amina Eze,Female,Support Staff,Maternity,Full-Time,9
+ST-1391,Amina Adeyemi,Female,Support Staff,Maternity,Full-Time,7
+ST-1392,Dr. Ifunanya Mohammed,Female,Doctor,Neurology,Locum,15
+ST-1393,Dr. Zainab Abubakar,Female,Doctor,Neurology,Full-Time,17
+ST-1394,Dr. Chinedu Balogun,Male,Doctor,Neurology,Full-Time,6
+ST-1395,Dr. Sani Okafor,Male,Doctor,Neurology,Full-Time,7
+ST-1396,Dr. Oluwaseun Danladi,Male,Doctor,Neurology,Full-Time,5
+ST-1397,Dr. Folake Umeh,Female,Doctor,Neurology,Part-Time,11
+ST-1398,Dr. Ibrahim Chukwu,Male,Doctor,Neurology,Full-Time,6
+ST-1399,Dr. Segun Osei,Male,Doctor,Neurology,Full-Time,20
+ST-1400,Adaeze Fashola,Female,Nurse,Neurology,Full-Time,17
+ST-1401,Sadiya Bello,Female,Nurse,Neurology,Full-Time,2
+ST-1402,Chidinma Bello,Female,Nurse,Neurology,Full-Time,3
+ST-1403,Yetunde Mohammed,Female,Nurse,Neurology,Part-Time,12
+ST-1404,Grace Okafor,Female,Nurse,Neurology,Full-Time,20
+ST-1405,Segun Osei,Male,Nurse,Neurology,Full-Time,8
+ST-1406,David Onyeka,Male,Nurse,Neurology,Part-Time,5
+ST-1407,Tolu Okafor,Female,Nurse,Neurology,Locum,3
+ST-1408,Chukwuemeka Fashola,Male,Nurse,Neurology,Full-Time,5
+ST-1409,Segun Osei,Male,Nurse,Neurology,Full-Time,9
+ST-1410,Grace Danladi,Female,Nurse,Neurology,Full-Time,16
+ST-1411,Uche Eze,Female,Nurse,Neurology,Full-Time,5
+ST-1412,Fatima Fashola,Female,Nurse,Neurology,Full-Time,7
+ST-1413,Blessing Balogun,Female,Nurse,Neurology,Full-Time,19
+ST-1414,Adaeze Bello,Female,Nurse,Neurology,Full-Time,15
+ST-1415,Haruna Umeh,Male,Nurse,Neurology,Part-Time,17
+ST-1416,Emeka Nwosu,Male,Nurse,Neurology,Full-Time,3
+ST-1417,Uche Ibe,Female,Support Staff,Neurology,Part-Time,3
+ST-1418,Hauwa Akinola,Female,Support Staff,Neurology,Full-Time,2
+ST-1419,Yetunde Danladi,Female,Support Staff,Neurology,Full-Time,14
+ST-1420,Sadiya Bello,Female,Support Staff,Neurology,Full-Time,3
+ST-1421,Hauwa Chukwu,Female,Support Staff,Neurology,Full-Time,5
+ST-1422,Fatima Akinola,Female,Support Staff,Neurology,Full-Time,13
+ST-1423,Dr. Haruna Eze,Male,Doctor,Nephrology,Locum,12
+ST-1424,Dr. Haruna Onyeka,Male,Doctor,Nephrology,Full-Time,12
+ST-1425,Dr. Ngozi Garba,Female,Doctor,Nephrology,Part-Time,13
+ST-1426,Dr. Bisi Danladi,Female,Doctor,Nephrology,Part-Time,13
+ST-1427,Dr. Haruna Fashola,Male,Doctor,Nephrology,Full-Time,21
+ST-1428,Dr. Hauwa Fashola,Female,Doctor,Nephrology,Full-Time,6
+ST-1429,Dr. Kemi Mohammed,Female,Doctor,Nephrology,Full-Time,14
+ST-1430,Dr. Femi Olatunji,Male,Doctor,Nephrology,Full-Time,6
+ST-1431,Esther Ibe,Female,Nurse,Nephrology,Full-Time,18
+ST-1432,Ibrahim Balogun,Male,Nurse,Nephrology,Full-Time,6
+ST-1433,Chioma Lawal,Female,Nurse,Nephrology,Full-Time,2
+ST-1434,Sadiya Danladi,Female,Nurse,Nephrology,Full-Time,8
+ST-1435,Emeka Garba,Male,Nurse,Nephrology,Full-Time,9
+ST-1436,Folake Akinola,Female,Nurse,Nephrology,Full-Time,14
+ST-1437,Adebayo Danladi,Male,Nurse,Nephrology,Locum,5
+ST-1438,Fatima Eze,Female,Nurse,Nephrology,Part-Time,11
+ST-1439,Segun Eze,Male,Nurse,Nephrology,Locum,4
+ST-1440,Adebayo Danladi,Male,Nurse,Nephrology,Locum,5
+ST-1441,Chinedu Okafor,Male,Nurse,Nephrology,Part-Time,13
+ST-1442,Bisi Olatunji,Female,Nurse,Nephrology,Full-Time,3
+ST-1443,Segun Bello,Male,Nurse,Nephrology,Locum,7
+ST-1444,Haruna Lawal,Male,Nurse,Nephrology,Full-Time,13
+ST-1445,Ifunanya Fashola,Female,Nurse,Nephrology,Locum,13
+ST-1446,Usman Chukwu,Male,Nurse,Nephrology,Full-Time,16
+ST-1447,Ifunanya Okonkwo,Female,Nurse,Nephrology,Full-Time,3
+ST-1448,Haruna Onyeka,Male,Nurse,Nephrology,Part-Time,14
+ST-1449,Kelechi Suleiman,Male,Nurse,Nephrology,Full-Time,15
+ST-1450,Segun Olatunji,Male,Support Staff,Nephrology,Full-Time,10
+ST-1451,Halima Bello,Female,Support Staff,Nephrology,Full-Time,11
+ST-1452,Zainab Eze,Female,Support Staff,Nephrology,Full-Time,8
+ST-1453,Damilola Akinola,Male,Support Staff,Nephrology,Full-Time,1
+ST-1454,Babatunde Suleiman,Male,Support Staff,Nephrology,Full-Time,6
+ST-1455,Sadiya Balogun,Female,Support Staff,Nephrology,Full-Time,4
